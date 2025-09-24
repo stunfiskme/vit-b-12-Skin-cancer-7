@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+*.pth
+data/
